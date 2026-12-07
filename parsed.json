@@ -43412,5 +43412,44 @@
     "img": "https://imgs.xkcd.com/comics/tiny_squirrels.png",
     "title": "Tiny Squirrels",
     "day": "27"
+  },
+  {
+    "month": "11",
+    "num": 3331,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Home Advice",
+    "transcript": "",
+    "alt": "'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'",
+    "img": "https://imgs.xkcd.com/comics/home_advice.png",
+    "title": "Home Advice",
+    "day": "30"
+  },
+  {
+    "month": "12",
+    "num": 3332,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Dark Water",
+    "transcript": "",
+    "alt": "The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.",
+    "img": "https://imgs.xkcd.com/comics/dark_water.png",
+    "title": "Dark Water",
+    "day": "2"
+  },
+  {
+    "month": "12",
+    "num": 3333,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Canal Construction",
+    "transcript": "",
+    "alt": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.",
+    "img": "https://imgs.xkcd.com/comics/canal_construction.png",
+    "title": "Canal Construction",
+    "day": "4"
   }
 ]
