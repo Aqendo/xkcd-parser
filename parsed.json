@@ -43451,5 +43451,44 @@
     "img": "https://imgs.xkcd.com/comics/canal_construction.png",
     "title": "Canal Construction",
     "day": "4"
+  },
+  {
+    "month": "12",
+    "num": 3334,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Metacleaner",
+    "transcript": "",
+    "alt": "UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.",
+    "img": "https://imgs.xkcd.com/comics/metacleaner.png",
+    "title": "Metacleaner",
+    "day": "7"
+  },
+  {
+    "month": "12",
+    "num": 3335,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Restrictions",
+    "transcript": "",
+    "alt": "Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.",
+    "img": "https://imgs.xkcd.com/comics/restrictions.png",
+    "title": "Restrictions",
+    "day": "9"
+  },
+  {
+    "month": "12",
+    "num": 3336,
+    "link": "",
+    "year": "2026",
+    "news": "",
+    "safe_title": "Bank Exchange",
+    "transcript": "",
+    "alt": "Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.",
+    "img": "https://imgs.xkcd.com/comics/bank_exchange.png",
+    "title": "Bank Exchange",
+    "day": "11"
   }
 ]
